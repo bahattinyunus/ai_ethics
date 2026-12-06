@@ -324,3 +324,7 @@ Bu repoda yer alan eğitim materyalleri:
 *   📄 [Eğitim Sunumu (PDF)](resources/Egitim_Sunumu.pdf) - Yapay zeka etiği üzerine kapsamlı sunum.
 *   📖 [Terimler Sözlüğü (PDF)](resources/Terimler_Sozlugu.pdf) - Alandaki temel kavramların açıklamaları.
 
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
